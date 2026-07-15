@@ -8,15 +8,15 @@ if (idade<5) {
     categoria="Bebê";
 }
 else if (idade>=5 && idade <=12) {
-    valorFinal = valorIngresso * 0.5;
+    valorFinal = valorIngresso *0.5;
     categoria = "Infantil";
 }
 else if (idade>= 13 && idade <=17) {
-    valorFinal = valorIngresso * 0.8;
+    valorFinal = valorIngresso *0.8;
     categoria = "Juvenil";
 }
 else if (idade>=60) {
-    valorFinal=valorIngresso * 0.7;
+    valorFinal=valorIngresso *0.7;
     categoria="Sênior";
 }
 else {
